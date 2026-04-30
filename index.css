@@ -1,0 +1,18 @@
+#no1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: blue;
+}
+.head{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: brown;
+}
+#no2{
+    font-size: x-large;
+    background-color: turquoise;
+}
+
+#no3{
+    font-style: italic;
+    font-size: small;
+color: rebeccapurple
+;}
